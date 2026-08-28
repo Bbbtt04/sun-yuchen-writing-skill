@@ -1,0 +1,4 @@
+interface:
+  display_name: "孙宇晨写作"
+  short_description: "用亿万富翁冷账叙事创作精确、克制且带黑色幽默的中文虚构故事"
+  default_prompt: "使用 $sun-yuchen-writing，把我的素材写成一篇数字精确、情绪克制、结尾回环的第一人称虚构故事。"
